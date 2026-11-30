@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-11-30T13:56:09.315533+00:00",
+  "attempted_at": "2026-11-30T15:40:03.901295+00:00",
   "series": {},
   "errors": {
     "INDPRO": "FRED_API_KEY_MISSING",
