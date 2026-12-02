@@ -1,7 +1,7 @@
 {
-  "attempted_at_utc": "2026-12-01T00:00:24.305088+00:00",
+  "attempted_at_utc": "2026-12-02T00:47:40.207312+00:00",
   "treasury": "COLLECTION_FAILED",
-  "treasury_error": "ValueError: No daily yield observations found",
+  "treasury_error": "HTTPError: HTTP Error 404: Not Found",
   "macro": "COMPLETE",
   "macro_collected_series": 4,
   "macro_failed_factors": [],
