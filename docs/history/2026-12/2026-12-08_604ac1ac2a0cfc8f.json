@@ -1,0 +1,27 @@
+{
+  "dataset": "Daily Treasury Par Yield Curve Rates",
+  "intraday_quote": false,
+  "live_intraday_market_data_verified": false,
+  "note": "Official daily yield curve observation; not an intraday futures feed or trade signal.",
+  "observation_count": 6,
+  "observation_date": "2026-12-08",
+  "publication_time_verified": false,
+  "research_ready": false,
+  "retrieved_at_utc": "2026-12-09T07:39:54.558622+00:00",
+  "source": "US Treasury",
+  "source_file_sha256": "604ac1ac2a0cfc8f4a854d4a78ea1eb3f39050b5af4e4e3bc4a830dc7948c5f9",
+  "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+  "yields_percent": {
+    "10y": 5.01,
+    "1m": 4.29,
+    "1y": 4.71,
+    "20y": 5.42,
+    "2y": 4.83,
+    "30y": 5.38,
+    "3m": 4.37,
+    "3y": 4.81,
+    "5y": 4.85,
+    "6m": 4.54,
+    "7y": 4.92
+  }
+}
