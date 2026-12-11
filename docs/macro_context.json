@@ -1,5 +1,5 @@
 {
-  "retrieved_at_utc": "2026-12-10T11:15:58.971033+00:00",
+  "retrieved_at_utc": "2026-12-11T12:00:19.013269+00:00",
   "provider": "Federal Reserve Bank of St. Louis (FRED)",
   "release_dates_verified": false,
   "series": {
@@ -9,8 +9,8 @@
       "value": 102.2421,
       "unit": "index",
       "observation_date": "2026-10-01",
-      "retrieved_at_utc": "2026-12-10T11:15:58.971033+00:00",
-      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?cosd=2025-12-09&id=INDPRO",
+      "retrieved_at_utc": "2026-12-11T12:00:19.013269+00:00",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?cosd=2025-12-10&id=INDPRO",
       "publication_date": null,
       "publication_date_verified": false,
       "status": "CONTEXT_ONLY_RELEASE_DATE_UNVERIFIED"
@@ -18,11 +18,11 @@
     "Inflation": {
       "series_id": "CPIAUCSL",
       "indicator": "Consumer Price Index for All Urban Consumers",
-      "value": 337.476,
+      "value": 337.196,
       "unit": "index",
-      "observation_date": "2026-10-01",
-      "retrieved_at_utc": "2026-12-10T11:15:58.971033+00:00",
-      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?cosd=2025-12-09&id=CPIAUCSL",
+      "observation_date": "2026-11-01",
+      "retrieved_at_utc": "2026-12-11T12:00:19.013269+00:00",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?cosd=2025-12-10&id=CPIAUCSL",
       "publication_date": null,
       "publication_date_verified": false,
       "status": "CONTEXT_ONLY_RELEASE_DATE_UNVERIFIED"
@@ -30,11 +30,11 @@
     "Credit": {
       "series_id": "BAMLH0A0HYM2",
       "indicator": "ICE BofA US High Yield Option-Adjusted Spread",
-      "value": 3.6,
+      "value": 3.65,
       "unit": "percentage points",
-      "observation_date": "2026-12-08",
-      "retrieved_at_utc": "2026-12-10T11:15:58.971033+00:00",
-      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?cosd=2025-12-09&id=BAMLH0A0HYM2",
+      "observation_date": "2026-12-09",
+      "retrieved_at_utc": "2026-12-11T12:00:19.013269+00:00",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?cosd=2025-12-10&id=BAMLH0A0HYM2",
       "publication_date": null,
       "publication_date_verified": false,
       "status": "CONTEXT_ONLY_RELEASE_DATE_UNVERIFIED"
@@ -42,11 +42,11 @@
     "Liquidity": {
       "series_id": "WALCL",
       "indicator": "Federal Reserve Total Assets",
-      "value": 6737773.0,
+      "value": 6743107.0,
       "unit": "millions of USD",
-      "observation_date": "2026-12-02",
-      "retrieved_at_utc": "2026-12-10T11:15:58.971033+00:00",
-      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?cosd=2025-12-09&id=WALCL",
+      "observation_date": "2026-12-09",
+      "retrieved_at_utc": "2026-12-11T12:00:19.013269+00:00",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?cosd=2025-12-10&id=WALCL",
       "publication_date": null,
       "publication_date_verified": false,
       "status": "CONTEXT_ONLY_RELEASE_DATE_UNVERIFIED"

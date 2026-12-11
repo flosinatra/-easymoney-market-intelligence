@@ -26,14 +26,14 @@
           "field": "US30Y Yield",
           "audit_status": "Candidate, untested",
           "evidence_status": "DAILY_OBSERVATION_ONLY",
-          "value": 5.31
+          "value": 5.3
         },
         {
           "cell": "C2",
           "field": "US10Y Yield",
           "audit_status": "Candidate, untested",
           "evidence_status": "DAILY_OBSERVATION_ONLY",
-          "value": 4.92
+          "value": 4.93
         },
         {
           "cell": "D2",
@@ -61,7 +61,7 @@
           "field": "US03M Yield",
           "audit_status": "Candidate, untested",
           "evidence_status": "DAILY_OBSERVATION_ONLY",
-          "value": 4.38
+          "value": 4.36
         },
         {
           "cell": "H2",
@@ -957,7 +957,7 @@
       }
     ]
   },
-  "treasury_observation_date": "2026-12-09",
+  "treasury_observation_date": "2026-12-10",
   "live_market_data_verified": false,
   "all_gates_complete": false
 }
