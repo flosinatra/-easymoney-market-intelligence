@@ -1,9 +1,14 @@
 {
-  "attempted_at_utc": "2026-12-11T12:00:18.732496+00:00",
+  "attempted_at_utc": "2026-12-12T12:18:41.475288+00:00",
   "treasury": "COLLECTION_SUCCEEDED",
-  "treasury_observation_date": "2026-12-10",
-  "macro": "COMPLETE",
-  "macro_collected_series": 4,
-  "macro_failed_factors": [],
+  "treasury_observation_date": "2026-12-11",
+  "macro": "COLLECTION_FAILED_OR_UNVERIFIED",
+  "macro_collected_series": 0,
+  "macro_failed_factors": [
+    "Credit",
+    "Growth",
+    "Inflation",
+    "Liquidity"
+  ],
   "pipeline": "REPORTS_BUILT_NOT_GATE_PASSED"
 }
