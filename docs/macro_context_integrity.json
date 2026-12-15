@@ -1,13 +1,8 @@
 {
-  "status": "CONTEXT_AVAILABLE_UNSCORED",
-  "retrieved_at_utc": "2026-12-11T12:00:19.013269+00:00",
-  "factors": {
-    "Growth": "CONTEXT_ONLY",
-    "Inflation": "CONTEXT_ONLY",
-    "Credit": "CONTEXT_ONLY",
-    "Liquidity": "CONTEXT_ONLY"
-  },
-  "available_factors": 4,
+  "status": "STALE_OR_INVALID_RETRIEVAL",
+  "retrieved_at_utc": null,
+  "factors": {},
+  "available_factors": 0,
   "missing_factors": [],
   "warning": "FRED observation dates do not establish release timing; no scores derived."
 }
