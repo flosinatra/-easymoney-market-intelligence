@@ -1,7 +1,7 @@
 {
-  "attempted_at_utc": "2026-12-18T02:15:35.048785+00:00",
+  "attempted_at_utc": "2026-12-19T02:05:30.906561+00:00",
   "treasury": "COLLECTION_SUCCEEDED",
-  "treasury_observation_date": "2026-12-17",
+  "treasury_observation_date": "2026-12-18",
   "macro": "COLLECTION_FAILED_OR_UNVERIFIED",
   "macro_collected_series": 0,
   "macro_failed_factors": [
