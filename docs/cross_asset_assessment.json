@@ -4,11 +4,11 @@
   "gate_result": "NOT_ASSESSED",
   "execution_status": "NOT_ASSESSED",
   "source": "U.S. Treasury daily par yields",
-  "observation_date": "2026-12-23",
-  "retrieved_at_utc": "2026-12-24T03:13:46.280058+00:00",
+  "observation_date": "2026-12-24",
+  "retrieved_at_utc": "2026-12-25T03:03:04.150283+00:00",
   "curve_spreads_basis_points": {
-    "10Y minus 2Y": 17.0,
-    "10Y minus 3M": 57.0
+    "10Y minus 2Y": 19.0,
+    "10Y minus 3M": 58.0
   },
   "evidence_status": "DAILY_CURVE_CONTEXT_ONLY",
   "limitations": [
