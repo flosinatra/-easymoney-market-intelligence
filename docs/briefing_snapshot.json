@@ -75,7 +75,7 @@
           102.2902
         ]
       ],
-      "checked": "2026-12-24T18:47:55.837Z",
+      "checked": "2026-12-25T06:07:41.732Z",
       "kind": "refreshed",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO"
     },
@@ -154,7 +154,7 @@
           337.196
         ]
       ],
-      "checked": "2026-12-24T18:47:55.837Z",
+      "checked": "2026-12-25T06:07:41.732Z",
       "kind": "refreshed",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL"
     },
@@ -312,7 +312,7 @@
           132.847
         ]
       ],
-      "checked": "2026-12-24T18:47:55.837Z",
+      "checked": "2026-12-25T06:07:41.732Z",
       "kind": "refreshed",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI"
     },
@@ -391,7 +391,7 @@
           131.71
         ]
       ],
-      "checked": "2026-12-24T18:47:55.837Z",
+      "checked": "2026-12-25T06:07:41.732Z",
       "kind": "refreshed",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE"
     },
@@ -470,7 +470,7 @@
           159209
         ]
       ],
-      "checked": "2026-12-24T18:47:55.837Z",
+      "checked": "2026-12-25T06:07:41.732Z",
       "kind": "refreshed",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS"
     },
@@ -549,7 +549,7 @@
           4
         ]
       ],
-      "checked": "2026-12-24T18:47:55.837Z",
+      "checked": "2026-12-25T06:07:41.732Z",
       "kind": "refreshed",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE"
     },
@@ -628,7 +628,7 @@
           24663.36
         ]
       ],
-      "checked": "2026-12-24T18:47:55.837Z",
+      "checked": "2026-12-25T06:07:41.732Z",
       "kind": "refreshed",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPC1"
     },
@@ -707,7 +707,7 @@
           17003
         ]
       ],
-      "checked": "2026-12-24T18:47:55.837Z",
+      "checked": "2026-12-25T06:07:41.732Z",
       "kind": "refreshed",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEC96"
     },
@@ -786,7 +786,7 @@
           4.85
         ]
       ],
-      "checked": "2026-12-24T18:47:55.837Z",
+      "checked": "2026-12-25T06:07:41.732Z",
       "kind": "refreshed",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2"
     },
@@ -865,16 +865,12 @@
           5.02
         ]
       ],
-      "checked": "2026-12-24T18:47:55.837Z",
+      "checked": "2026-12-25T06:07:41.732Z",
       "kind": "refreshed",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10"
     },
     "DFII10": {
       "rows": [
-        [
-          "2026-11-25",
-          2.73
-        ],
         [
           "2026-11-27",
           2.79
@@ -942,9 +938,13 @@
         [
           "2026-12-21",
           2.87
+        ],
+        [
+          "2026-12-22",
+          2.86
         ]
       ],
-      "checked": "2026-12-24T18:47:55.837Z",
+      "checked": "2026-12-25T06:07:41.732Z",
       "kind": "refreshed",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10"
     },
@@ -1023,7 +1023,7 @@
           2.13
         ]
       ],
-      "checked": "2026-12-24T18:47:55.837Z",
+      "checked": "2026-12-25T06:07:41.732Z",
       "kind": "refreshed",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE"
     },
@@ -1102,7 +1102,7 @@
           3.55
         ]
       ],
-      "checked": "2026-12-24T18:47:55.837Z",
+      "checked": "2026-12-25T06:07:41.732Z",
       "kind": "refreshed",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2"
     },
@@ -1181,7 +1181,7 @@
           0.96
         ]
       ],
-      "checked": "2026-12-24T18:47:55.837Z",
+      "checked": "2026-12-25T06:07:41.732Z",
       "kind": "refreshed",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM"
     },
@@ -1260,7 +1260,7 @@
           6749679
         ]
       ],
-      "checked": "2026-12-24T18:47:55.837Z",
+      "checked": "2026-12-25T06:07:41.732Z",
       "kind": "refreshed",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL"
     },
@@ -1339,7 +1339,7 @@
           2992295
         ]
       ],
-      "checked": "2026-12-24T18:47:55.837Z",
+      "checked": "2026-12-25T06:07:41.732Z",
       "kind": "refreshed",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WRESBAL"
     },
@@ -1418,20 +1418,12 @@
           849676
         ]
       ],
-      "checked": "2026-12-24T18:47:55.837Z",
+      "checked": "2026-12-25T06:07:41.732Z",
       "kind": "refreshed",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WTREGEN"
     },
     "RRPONTSYD": {
       "rows": [
-        [
-          "2026-11-27",
-          0.35
-        ],
-        [
-          "2026-11-30",
-          0.242
-        ],
         [
           "2026-12-01",
           0.57
@@ -1495,9 +1487,17 @@
         [
           "2026-12-22",
           0.262
+        ],
+        [
+          "2026-12-23",
+          1.415
+        ],
+        [
+          "2026-12-24",
+          0.85
         ]
       ],
-      "checked": "2026-12-24T18:47:55.837Z",
+      "checked": "2026-12-25T06:07:41.732Z",
       "kind": "refreshed",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RRPONTSYD"
     },
@@ -1576,40 +1576,12 @@
           4.19
         ]
       ],
-      "checked": "2026-12-24T18:47:55.837Z",
+      "checked": "2026-12-25T06:07:41.732Z",
       "kind": "refreshed",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR"
     },
     "IORB": {
       "rows": [
-        [
-          "2026-12-01",
-          3.9
-        ],
-        [
-          "2026-12-02",
-          3.9
-        ],
-        [
-          "2026-12-03",
-          3.9
-        ],
-        [
-          "2026-12-04",
-          3.9
-        ],
-        [
-          "2026-12-05",
-          3.9
-        ],
-        [
-          "2026-12-06",
-          3.9
-        ],
-        [
-          "2026-12-07",
-          3.9
-        ],
         [
           "2026-12-08",
           3.9
@@ -1653,10 +1625,38 @@
         [
           "2026-12-18",
           4.15
+        ],
+        [
+          "2026-12-19",
+          4.15
+        ],
+        [
+          "2026-12-20",
+          4.15
+        ],
+        [
+          "2026-12-21",
+          4.15
+        ],
+        [
+          "2026-12-22",
+          4.15
+        ],
+        [
+          "2026-12-23",
+          4.15
+        ],
+        [
+          "2026-12-24",
+          4.15
+        ],
+        [
+          "2026-12-25",
+          4.15
         ]
       ],
-      "checked": "2026-12-18T22:50:37.938Z",
-      "kind": "saved collection",
+      "checked": "2026-12-25T06:07:41.732Z",
+      "kind": "refreshed",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB"
     },
     "NFCI": {
@@ -1734,7 +1734,7 @@
           -0.433
         ]
       ],
-      "checked": "2026-12-24T18:47:55.837Z",
+      "checked": "2026-12-25T06:07:41.732Z",
       "kind": "refreshed",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI"
     },
@@ -1813,7 +1813,7 @@
           15.68
         ]
       ],
-      "checked": "2026-12-24T18:47:55.837Z",
+      "checked": "2026-12-25T06:07:41.732Z",
       "kind": "refreshed",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS"
     },
@@ -1892,7 +1892,7 @@
           7378.44
         ]
       ],
-      "checked": "2026-12-24T18:47:55.837Z",
+      "checked": "2026-12-25T06:07:41.732Z",
       "kind": "refreshed",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500"
     },
@@ -1971,7 +1971,7 @@
           27865.04
         ]
       ],
-      "checked": "2026-12-24T18:47:55.837Z",
+      "checked": "2026-12-25T06:07:41.732Z",
       "kind": "refreshed",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQ100"
     },
@@ -2050,7 +2050,7 @@
           125.8799
         ]
       ],
-      "checked": "2026-12-24T18:47:55.837Z",
+      "checked": "2026-12-25T06:07:41.732Z",
       "kind": "refreshed",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS"
     },
@@ -2129,27 +2129,27 @@
           86.64
         ]
       ],
-      "checked": "2026-12-24T18:47:55.837Z",
+      "checked": "2026-12-25T06:07:41.732Z",
       "kind": "refreshed",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO"
     }
   },
   "treasury": {
-    "day": "2026-12-23",
+    "day": "2026-12-24",
     "y": {
       "1m": 4.35,
       "3m": 4.46,
       "6m": 4.66,
-      "1y": 4.75,
-      "2y": 4.86,
-      "3y": 4.86,
-      "5y": 4.87,
+      "1y": 4.77,
+      "2y": 4.85,
+      "3y": 4.85,
+      "5y": 4.86,
       "7y": 4.93,
-      "10y": 5.03,
-      "20y": 5.45,
-      "30y": 5.42
+      "10y": 5.04,
+      "20y": 5.46,
+      "30y": 5.43
     },
-    "checked": "2026-12-24T03:13:46.280058+00:00",
+    "checked": "2026-12-25T03:03:04.150283+00:00",
     "kind": "hosted receipt"
   },
   "curve": [
@@ -2882,7 +2882,6 @@
   "schema_version": 2,
   "errors": {
     "CPILFESL": "Automatic FRED refresh unavailable: HTTP 403",
-    "IORB": "Automatic FRED refresh unavailable: HTTP 403",
     "calendar": "BLS collection unavailable; dated reference calendar retained"
   },
   "fed": {
@@ -2903,27 +2902,26 @@
         "value": 4.19
       }
     ],
-    "checked": "2026-12-24T18:47:55.837Z",
+    "checked": "2026-12-25T06:07:41.732Z",
     "kind": "direct official collection",
     "source": "https://markets.newyorkfed.org/api/rates/all/latest.json"
   },
-  "checkpoint_at": "2026-12-24T03:19:21.491Z",
+  "checkpoint_at": "2026-12-24T18:47:55.837Z",
   "collector": {
-    "attempted_at": "2026-12-24T16:48:12.161408+00:00",
+    "attempted_at": "2026-12-25T02:44:33.085906+00:00",
     "status": "PARTIAL"
   },
-  "checked": "2026-12-24T18:47:55.837Z",
+  "checked": "2026-12-25T06:07:41.732Z",
   "health": {
     "state": "DEGRADED",
-    "checked": "2026-12-24T18:47:55.837Z",
-    "refreshed": 25,
+    "checked": "2026-12-25T06:07:41.732Z",
+    "refreshed": 26,
     "total": 27,
     "fed_verified": true,
     "treasury_verified": true,
-    "checkpoint_at": "2026-12-24T03:19:21.491Z",
+    "checkpoint_at": "2026-12-24T18:47:55.837Z",
     "errors": {
       "CPILFESL": "Automatic FRED refresh unavailable: HTTP 403",
-      "IORB": "Automatic FRED refresh unavailable: HTTP 403",
       "calendar": "BLS collection unavailable; dated reference calendar retained"
     }
   }
