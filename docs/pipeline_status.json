@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-25T03:08:05.772371+00:00",
+  "as_of_utc": "2026-12-26T03:02:10.453253+00:00",
   "pipeline": "REPORTS_BUILT",
   "treasury_status": "DAILY_NOMINAL_RATE_CONTEXT_ONLY",
   "macro_context_status": "STALE_OR_INVALID_RETRIEVAL",
@@ -11,9 +11,9 @@
   "collector_run_verified": false,
   "macro_collection_reconciliation": {
     "latest_attempt_status": "FAILED",
-    "latest_attempt_utc": "2026-12-25T03:03:04.331901+00:00",
+    "latest_attempt_utc": "2026-12-26T02:57:09.058320+00:00",
     "snapshot_utc": "2026-12-11T12:00:19.013269+00:00",
-    "snapshot_age_hours": 327.13,
+    "snapshot_age_hours": 351.03,
     "snapshot_status": "STALE_CONTEXT_ONLY",
     "latest_attempt_produced_snapshot": false,
     "latest_attempt_success": false,
